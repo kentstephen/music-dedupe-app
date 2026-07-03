@@ -1,0 +1,24 @@
+{
+  "name": "music-discovery-client-no-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Client-side music discovery. Watches Qobuz follows (artists + labels), dedups new releases via MusicBrainz, and emails a digest of Qobuz play links.",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "seed": "SEED_ONLY=true tsx src/index.ts",
+    "dry": "DRY_RUN=true tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "resend": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
